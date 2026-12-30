@@ -1,0 +1,8 @@
+{
+  "description": "A platform that shows new and trending GitHub projects that are attracting attention from programmers and designers, including their stars.",
+  "entry": "client/dist/index.html",
+  "name": "جديد GitHub",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "jdyd-github"
+}
